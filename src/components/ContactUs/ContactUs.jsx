@@ -4,6 +4,8 @@ import ContactUsHero from "./ContactUsHero"
 import ContactUsForm from "./ContactUsForm"
 import ContactUsInfo from "./ContactUsInfo"
 import ContactUsFAQ from "./ContactUsFAQ"
+import Contactmap from "./Contactmap"
+
 
 export default function ContactUs() {
   return (
@@ -14,6 +16,8 @@ export default function ContactUs() {
         <ContactUsInfo />
       </div>
       <ContactUsFAQ />
+      <Contactmap />
+      
     </main>
   )
 }
